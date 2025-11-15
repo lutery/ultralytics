@@ -192,3 +192,11 @@ calibration_*.npy
 *.heic
 *.ico
 *.raw
+
+
+#data
+data/bowl_plate/runs
+data/bowl_plate/test
+data/bowl_plate/train
+data/bowl_plate/valid
+data/*.zip
