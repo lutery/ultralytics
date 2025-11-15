@@ -1,0 +1,28 @@
+# YOLO11 Bowl & Plate Detection Dataset Configuration
+# Based on combined datasets from RoboFlow
+
+# Dataset paths (relative to this file)
+path: .
+train: train/images
+val: valid/images
+test: test/images
+
+# Number of classes
+nc: 2
+
+# Class names
+names:
+  0: bowl
+  1: plate
+
+# Dataset information
+dataset_info:
+  description: "Combined dataset for bowl and plate detection"
+  total_images: 887  # 840 train + 47 valid
+  sources:
+    - "bowls vs plates.v3i.yolov11.zip"
+    - "Plate - Bowl.v1i.yolov11.zip"
+  original_classes: 5  # Bowl, Burger, Fries, Glass, Plate
+  filtered_classes: 2  # Only bowl and plate
+  format: "YOLOv11"
+  annotation_type: "oriented bounding boxes (OBB)"

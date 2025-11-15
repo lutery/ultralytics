@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['Bowl', 'Burger', 'Fries', 'Glass', 'Plate']
+
+roboflow:
+  workspace: spyne-odwyj
+  project: plate---bowl
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/spyne-odwyj/plate---bowl/dataset/1
